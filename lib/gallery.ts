@@ -2350,6 +2350,12 @@ export const galleryCollections: GalleryCollection[] = [
     suburb: "Chatswood, NSW",
     summary:
       "F&S Painting completed a full interior refresh for this Chatswood apartment, including careful protection, patching, sanding, priming where required, and repainting across ceilings, walls, selected doors, windows, and frames.",
+    relatedLinks: [
+      {
+        label: "Explore painting services in Chatswood",
+        href: "/painters-chatswood",
+      },
+    ],
     coverImage:
       "/images/projects/chatswood-apartment-hallway-wardrobe-finish.webp",
     coverAlt:
