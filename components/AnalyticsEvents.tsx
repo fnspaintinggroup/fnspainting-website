@@ -89,7 +89,7 @@ export function AnalyticsEvents() {
     function handleSubmit(event: SubmitEvent) {
       const form = event.target instanceof HTMLFormElement ? event.target : null;
 
-      if (form?.id !== "quote-form") {
+      if (form?.id !== "quote-form" || form.dataset.step !== "contact") {
         return;
       }
 

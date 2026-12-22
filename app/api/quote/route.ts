@@ -1,3 +1,5 @@
+import { contactError } from "@/lib/quote-contact";
+import { createHash } from "node:crypto";
 import { NextResponse } from "next/server";
 import { businessDetails } from "@/lib/business";
 import { resolveQuoteReference } from "@/lib/quote-reference";
@@ -30,6 +32,9 @@ export async function POST(request: Request) {
   } catch {
     return NextResponse.json({ message: "The request could not be read. Please try again." }, { status: 400 });
   }
+  if (payload.website != null && payload.website !== "") {
+    return NextResponse.json({ message: "Please clear the website field or contact us by phone." }, { status: 400 });
+  }
   const name = clean(payload.name, 120).replace(/[\r\n]/g, " ");
   const email = clean(payload.email, 254);
   const phone = clean(payload.phone, 50);
@@ -37,8 +42,9 @@ export async function POST(request: Request) {
   const service = clean(payload.service, 120);
   const leadSource = clean(payload.leadSource, 120);
   const details = clean(payload.details, 15000);
-  if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !details) {
-    return NextResponse.json({ message: "Please enter your name, a valid email, and project details." }, { status: 400 });
+  const problem = contactError(phone, email);
+  if (problem || !name || !suburb || !service) {
+    return NextResponse.json({ message: problem || "Please enter your name, suburb and painting type." }, { status: 400 });
   }
   let attachments: ReturnType<typeof validateQuotePhotos>;
   try {
@@ -60,18 +66,19 @@ export async function POST(request: Request) {
   }
   const text = [
     "New free quote request from the F&S Painting website.", "",
-    `Name: ${name}`, `Email: ${email}`, `Phone: ${phone || "Not provided"}`,
+    `Name: ${name}`, `Email: ${email || "Not provided"}`, `Phone: ${phone || "Not provided"}`,
     `Property suburb: ${suburb || "Not provided"}`, `Service: ${service || "Not selected"}`,
     `How they found us: ${leadSource || "Not selected"}`, `Attached photos: ${attachments.length}`,
     ...(reference ? ["", `Example viewed: ${reference.title}`, `Example location: ${reference.location}`,
       `Example link: https://www.fnspainting.com.au${reference.path}`, "The example is a reference, not the customer's property address."] : []),
     "", "Project details:", details,
   ].join("\n");
+  const key = createHash("sha256").update(JSON.stringify([text, attachments, toEmail])).digest("hex");
   try {
     const response = await fetch("https://api.resend.com/emails", {
       method: "POST",
-      headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ from: fromEmail, to: [toEmail], reply_to: email,
+      headers: { "Idempotency-Key": "quote-" + key, Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ from: fromEmail, to: [toEmail], ...(email ? { reply_to: email } : {}),
         subject: `Free painting quote request from ${name}`, text,
         ...(attachments.length ? { attachments } : {}),
       }),
