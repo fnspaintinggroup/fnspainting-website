@@ -84,7 +84,14 @@ export async function POST(request: Request) {
       }),
     });
     if (!response.ok) {
-      console.error("Quote email provider error", { status: response.status });
+      // Only log a category. Provider messages may contain contact details.
+      const body = await response.json().catch(() => null);
+      const reason = String(body?.message || "");
+      const category = /only send testing emails/i.test(reason) ? "test_recipient_only"
+        : /domain.*not verified/i.test(reason) ? "domain_unverified"
+        : /api key/i.test(reason) ? "key_error"
+        : "other";
+      console.error("Quote email provider error", { status: response.status, category });
       return NextResponse.json({ message: "The request could not be sent. Please try again or email us, attaching your photos manually." }, { status: 502 });
     }
   } catch {

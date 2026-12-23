@@ -86,26 +86,10 @@ export function AnalyticsEvents() {
       }
     }
 
-    function handleSubmit(event: SubmitEvent) {
-      const form = event.target instanceof HTMLFormElement ? event.target : null;
-
-      if (form?.id !== "quote-form" || form.dataset.step !== "contact") {
-        return;
-      }
-
-      sendAnalyticsEvent("quote_form_submit", {
-        form_id: form.id,
-        form_name: "free_quote_request",
-        page_path: window.location.pathname,
-      });
-    }
-
     document.addEventListener("click", handleClick);
-    document.addEventListener("submit", handleSubmit);
 
     return () => {
       document.removeEventListener("click", handleClick);
-      document.removeEventListener("submit", handleSubmit);
     };
   }, []);
 

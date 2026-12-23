@@ -156,6 +156,11 @@ export function QuoteRequestForm({ initialReference = null }: { initialReference
       event.stopPropagation();
       return setIssue(!name.trim() ? "Please enter your first name." : problem);
     }
+    window.gtag?.("event", "quote_form_submit", {
+      form_id: "quote-form",
+      form_name: "free_quote_request",
+      page_path: window.location.pathname,
+    });
     setStatus("sending");
     setMessage("");
 
@@ -331,12 +336,16 @@ export function QuoteRequestForm({ initialReference = null }: { initialReference
         {message || `Your quote request will be sent to ${businessDetails.email}.`}
       </p>
       {status === "error" ? (
+        <div className="mt-3 rounded-lg bg-gumleaf/40 p-4">
+        <p>Your enquiry hasn’t been confirmed. You can also reach us directly.</p>
+        <p className="mt-2"><a className={link} href="tel:0452209113">Call</a> or <a className={link} href="sms:0452209113">text photos</a> to 0452 209 113.</p>
         <a
           className="mt-3 inline-flex rounded-md border border-eucalyptus px-4 py-2 text-sm font-semibold text-eucalyptus transition hover:bg-gumleaf"
           href={fallbackEmailHref}
         >
-          Open Email App — attach photos manually
+          Email {businessDetails.email} — attach photos manually
         </a>
+        </div>
       ) : null}
     </form>
   );
