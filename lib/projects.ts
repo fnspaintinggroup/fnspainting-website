@@ -39,6 +39,116 @@ export type Project = {
 
 export const projects: Project[] = [
 {
+  "slug": "east-lindfield-interior-painting",
+  "title": "East Lindfield Interior Repaint",
+  "location": "East Lindfield, NSW",
+  "serviceType": "Interior Painting",
+  "beforeImage": "/images/projects/east-lindfield/interior-before-1.webp",
+  "beforeImageAlt": "Ceiling preparation above covered furniture in the living and dining area",
+  "afterImage": "/images/projects/east-lindfield/interior-finish-1.webp",
+  "afterImageAlt": "Open living area",
+  "beforeAfterAspectRatio": "1280 / 960",
+  "description": "Compare the living and dining area, built-in shelving and bedroom before and after repainting. The finished gallery follows the rooms through to the halls and bathrooms.",
+  "materials": "Interior wall and ceiling coatings.",
+  "seoTitle": "East Lindfield Interior Repaint | Before & After | F&S Painting",
+  "seoDescription": "Compare the living and dining area, built-in shelving and bedroom before and after repainting. The finished gallery follows the rooms through to the halls and bathrooms.",
+  "additionalBeforeAfterViews": [
+    {
+      "id": "interior-view-2",
+      "title": "Built-in shelves and living space",
+      "caption": "Look past the shelving to the doorway to compare the wall and trim finishes.",
+      "beforeImage": "/images/projects/east-lindfield/interior-before-2.webp",
+      "beforeImageAlt": "Shelves beside a protected doorway",
+      "afterImage": "/images/projects/east-lindfield/interior-finish-5.webp",
+      "afterImageAlt": "Shelves and media unit below a skylight"
+    },
+    {
+      "id": "interior-view-3",
+      "title": "Bedroom and shutters",
+      "caption": "The shutters and ceiling fan show the position of the bed in both views.",
+      "beforeImage": "/images/projects/east-lindfield/interior-before-3.webp",
+      "beforeImageAlt": "Masked shutters and covered furniture",
+      "afterImage": "/images/projects/east-lindfield/interior-finish-4.webp",
+      "afterImageAlt": "Bedroom with white shutters"
+    }
+  ]
+},
+{
+  "slug": "east-lindfield-exterior-painting",
+  "title": "East Lindfield Exterior Walls and Gable",
+  "location": "East Lindfield, NSW",
+  "serviceType": "Exterior Painting",
+  "beforeImage": "/images/projects/east-lindfield/exterior-before-1.webp",
+  "beforeImageAlt": "Side steps and brickwork before painting",
+  "afterImage": "/images/projects/east-lindfield/exterior-finish-1.webp",
+  "afterImageAlt": "Finished side stairway and painted brickwork",
+  "beforeAfterAspectRatio": "960 / 1280",
+  "description": "See the brickwork beside the steps and the rear gable before and after painting. The gallery also shows the window surrounds, eaves, downpipes and materials used on site.",
+  "materials": "Exterior masonry and trim coatings.",
+  "seoTitle": "East Lindfield Exterior Walls and Gable | Before & After | F&S Painting",
+  "seoDescription": "See the brickwork beside the steps and the rear gable before and after painting. The gallery also shows the window surrounds, eaves, downpipes and materials used on site.",
+  "additionalBeforeAfterViews": [
+    {
+      "id": "exterior-view-2",
+      "title": "Rear gable",
+      "caption": "The first view shows the weathered boards up close. The second shows the finished gable above the rear stairs.",
+      "beforeImage": "/images/projects/east-lindfield/exterior-before-2.webp",
+      "beforeImageAlt": "Rear gable cladding before painting",
+      "afterImage": "/images/projects/east-lindfield/exterior-finish-14.webp",
+      "afterImageAlt": "Rear gable and exterior stairs"
+    }
+  ],
+  "additionalImages": [
+    {
+      "image": "/images/projects/east-lindfield/exterior-progress-1.webp",
+      "alt": "Side steps and adjacent walls during painting",
+      "label": "Progress"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-progress-2.webp",
+      "alt": "Gable and wall beside the driveway during work",
+      "label": "Progress"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-progress-3.webp",
+      "alt": "Upper cladding and window surrounds during exterior work",
+      "label": "Progress"
+    }
+  ]
+},
+{
+  "slug": "east-lindfield-garage-painting",
+  "title": "East Lindfield Garage Repaint",
+  "location": "East Lindfield, NSW",
+  "serviceType": "Exterior Painting",
+  "beforeImage": "/images/projects/east-lindfield/garage-before-1.webp",
+  "beforeImageAlt": "Garage walls and covered belongings before coating",
+  "afterImage": "/images/projects/east-lindfield/garage-finish-1.webp",
+  "afterImageAlt": "Finished walls and glass block window",
+  "beforeAfterAspectRatio": "1280 / 960",
+  "description": "The glass block window marks the same wall in both views. We applied Emer-Proof Vapour Control to most of the garage interior and the lower sections of the exterior.",
+  "materials": "Emer-Proof Vapour Control, Parts A and B.",
+  "seoTitle": "East Lindfield Garage Repaint | Before & After | F&S Painting",
+  "seoDescription": "The glass block window marks the same wall in both views. We applied Emer-Proof Vapour Control to most of the garage interior and the lower sections of the exterior.",
+  "additionalImages": [
+    {
+      "image": "/images/projects/east-lindfield/garage-progress-1.webp",
+      "alt": "Emer-Proof Vapour Control, Parts A and B",
+      "label": "Progress"
+    },
+    {
+      "image": "/images/projects/east-lindfield/garage-progress-2.webp",
+      "alt": "Garage walls during the coating process",
+      "label": "Progress"
+    },
+    {
+      "image": "/images/projects/east-lindfield/garage-progress-3.webp",
+      "alt": "Wall and floor junction during preparation and coating",
+      "label": "Progress"
+    }
+  ]
+},
+{
   "title": "Cromer Interior Wall Repaint",
   "slug": "cromer-interior-wall-repaint",
   "location": "Cromer, NSW",

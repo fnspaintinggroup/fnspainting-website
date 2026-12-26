@@ -222,6 +222,7 @@ export default async function GalleryCollectionPage({
                       <div className="relative overflow-hidden bg-mist" style={{ aspectRatio: item.aspectRatio ?? "4 / 3" }}>
                         <Image
                           src={item.image}
+                          unoptimized={item.image.startsWith("/images/projects/east-lindfield/")}
                           alt={item.alt}
                           fill
                           sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 90vw"

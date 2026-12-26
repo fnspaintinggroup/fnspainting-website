@@ -39,7 +39,7 @@ const lindfieldFaqs = [
   {
     question: "Can I see completed F&S Painting work near Lindfield?",
     answer:
-      "Yes. This page links to completed Lindfield window and trim work and a detailed East Lindfield exterior repaint with real project photographs.",
+      "Yes. Browse the interior, exterior and garage comparisons in East Lindfield, plus local window and trim projects.",
   },
   {
     question: "What should I send for a Lindfield painting quote?",
@@ -49,6 +49,30 @@ const lindfieldFaqs = [
 ];
 
 const localProjects = [
+{
+  "title": "East Lindfield Interior Repaint",
+  "description": "Compare the living and dining area, built-in shelving and bedroom before and after repainting. The finished gallery follows the rooms through to the halls and bathrooms.",
+  "image": "/images/projects/east-lindfield/interior-finish-1.webp",
+  "alt": "Open living area",
+  "href": "/projects/east-lindfield-interior-painting",
+  "label": "3 before & after pairs · 28 gallery photos"
+},
+{
+  "title": "East Lindfield Exterior Walls and Gable",
+  "description": "See the brickwork beside the steps and the rear gable before and after painting. The gallery also shows the window surrounds, eaves, downpipes and materials used on site.",
+  "image": "/images/projects/east-lindfield/exterior-finish-14.webp",
+  "alt": "Rear gable and exterior stairs",
+  "href": "/projects/east-lindfield-exterior-painting",
+  "label": "2 before & after pairs · 23 gallery photos"
+},
+{
+  "title": "East Lindfield Garage Repaint",
+  "description": "The glass block window marks the same wall in both views. We applied Emer-Proof Vapour Control to most of the garage interior and the lower sections of the exterior.",
+  "image": "/images/projects/east-lindfield/garage-finish-1.webp",
+  "alt": "Finished walls and glass block window",
+  "href": "/projects/east-lindfield-garage-painting",
+  "label": "1 before & after pair · 4 gallery photos"
+},
   {
     title: "East Lindfield Exterior House Repaint",
     description:
@@ -90,7 +114,7 @@ const trustHighlights = [
 export const metadata: Metadata = pageMetadata({
   title: "House Painters Lindfield | Exterior & Timber Specialists",
   description:
-    "See 19 real Lindfield and East Lindfield project photos covering exterior walls, timber windows, doors and trim. Licensed painters and free on-site quotes.",
+    "Explore Lindfield and East Lindfield painting projects with before and after photos of rooms, exterior walls, garage walls and timber trim.",
   path: "/painters-lindfield",
   image: "/images/projects/east-lindfield-exterior-front-facade-finish.jpg",
 });
@@ -178,8 +202,7 @@ export default function PaintersLindfieldPage() {
               Painters Lindfield
             </h1>
             <p className="mt-7 max-w-3xl text-base font-medium leading-7 text-white/88 sm:text-xl">
-              See 19 real local project photos, including a detailed East Lindfield
-              exterior repaint, then request a free on-site quote for your property.
+              Compare East Lindfield interiors, exterior walls and a garage before and after painting, then explore the finished galleries.
             </p>
             <div className="mt-6 flex flex-wrap gap-2 text-sm font-semibold text-white">
               <a
@@ -272,7 +295,7 @@ export default function PaintersLindfieldPage() {
                 </h2>
                 <p className="mt-3 leading-7 text-ink/70">{project.description}</p>
                 <span className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-eucalyptus group-hover:text-clay">
-                  View real project photos <ArrowRight aria-hidden="true" size={16} />
+                  {project.href.startsWith("/projects/") ? "View before & after" : "View real project photos"} <ArrowRight aria-hidden="true" size={16} />
                 </span>
               </div>
             </Link>

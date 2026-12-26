@@ -370,7 +370,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                         alt={image.alt}
                         fill
                         sizes="(min-width: 768px) 50vw, 100vw"
-                        className="object-cover"
+                        className={image.image.startsWith("/images/projects/east-lindfield/") ? "object-contain" : "object-cover"}
                       />
                       <span
                         className={`absolute left-4 top-4 rounded-md px-3 py-1 text-xs font-semibold uppercase tracking-[0.12em] text-white ${

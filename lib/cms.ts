@@ -194,6 +194,7 @@ function fallbackCmsReviews(): CmsReview[] {
     customerName: review.name,
     rating: review.rating,
     reviewText: review.quote,
+    projectContext: "context" in review ? review.context : undefined,
     source: "Google",
     featured: true,
   }));
@@ -263,6 +264,10 @@ function applyLocalGalleryCollectionCorrections(
     (item) => item.slug === collection.slug,
   );
 
+  if (collection.slug === "east-lindfield-exterior-house-repaint" && localCollection) {
+    return { ...collection, relatedLinks: localCollection.relatedLinks };
+  }
+
   return localCollection &&
     (collection.slug === "chatswood-commercial-reception-finish" ||
       collection.slug === "north-willoughby-fence-painting" ||
@@ -290,6 +295,7 @@ function galleryCardFromCollection(collection: GalleryCollection): GalleryImage 
     caption: collection.summary,
     suburb: collection.suburb,
     collectionSlug: collection.slug,
+    ...(collection.coverImage.startsWith("/images/projects/east-lindfield/") ? { projectSlug: collection.projectSlug } : {}),
     photoCount: collection.images.length,
   };
 }

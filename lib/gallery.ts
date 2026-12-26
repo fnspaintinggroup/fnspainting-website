@@ -69,6 +69,39 @@ export const galleryCategories: GalleryCategory[] = [
 
 export const galleryImages: GalleryImage[] = [
 {
+  "title": "East Lindfield Interior Repaint",
+  "category": "Interior Painting",
+  "suburb": "East Lindfield, NSW",
+  "image": "/images/projects/east-lindfield/interior-finish-1.webp",
+  "alt": "Open living area",
+  "caption": "Compare the living and dining area, built-in shelving and bedroom before and after repainting. The finished gallery follows the rooms through to the halls and bathrooms.",
+  "collectionSlug": "east-lindfield-interior-painting",
+  "projectSlug": "east-lindfield-interior-painting",
+  "photoCount": 28
+},
+{
+  "title": "East Lindfield Exterior Walls and Gable",
+  "category": "Exterior Painting",
+  "suburb": "East Lindfield, NSW",
+  "image": "/images/projects/east-lindfield/exterior-finish-14.webp",
+  "alt": "Rear gable and exterior stairs",
+  "caption": "See the brickwork beside the steps and the rear gable before and after painting. The gallery also shows the window surrounds, eaves, downpipes and materials used on site.",
+  "collectionSlug": "east-lindfield-exterior-painting",
+  "projectSlug": "east-lindfield-exterior-painting",
+  "photoCount": 23
+},
+{
+  "title": "East Lindfield Garage Repaint",
+  "category": "Exterior Painting",
+  "suburb": "East Lindfield, NSW",
+  "image": "/images/projects/east-lindfield/garage-finish-1.webp",
+  "alt": "Finished walls and glass block window",
+  "caption": "The glass block window marks the same wall in both views. We applied Emer-Proof Vapour Control to most of the garage interior and the lower sections of the exterior.",
+  "collectionSlug": "east-lindfield-garage-painting",
+  "projectSlug": "east-lindfield-garage-painting",
+  "photoCount": 4
+},
+{
   "title": "Cromer Interior Wall Repaint",
   "category": "Interior Painting",
   "image": "/images/projects/cromer-interior-gallery-01.webp",
@@ -512,6 +545,469 @@ export const featuredGalleryImages = featuredGalleryTitles
   .filter((item): item is GalleryImage => Boolean(item));
 
 export const galleryCollections: GalleryCollection[] = [
+{
+  "slug": "east-lindfield-interior-painting",
+  "title": "East Lindfield Interior Repaint",
+  "category": "Interior Painting",
+  "suburb": "East Lindfield, NSW",
+  "summary": "Compare the living and dining area, built-in shelving and bedroom before and after repainting. The finished gallery follows the rooms through to the halls and bathrooms.",
+  "coverImage": "/images/projects/east-lindfield/interior-finish-1.webp",
+  "coverAlt": "Open living area",
+  "projectSlug": "east-lindfield-interior-painting",
+  "relatedLinks": [
+    {
+      "label": "Painting services in Lindfield",
+      "href": "/painters-lindfield"
+    },
+    {
+      "label": "East Lindfield Exterior Walls and Gable",
+      "href": "/projects/east-lindfield-exterior-painting"
+    },
+    {
+      "label": "East Lindfield Garage Repaint",
+      "href": "/projects/east-lindfield-garage-painting"
+    }
+  ],
+  "images": [
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-1.webp",
+      "alt": "Open living area",
+      "aspectRatio": "1280 / 960",
+      "title": "Open living area",
+      "caption": "East Lindfield • Interior • 1 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-2.webp",
+      "alt": "Kitchen island and windows",
+      "aspectRatio": "1280 / 960",
+      "title": "Kitchen island and windows",
+      "caption": "East Lindfield • Interior • 2 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-3.webp",
+      "alt": "Pendant lights above the kitchen bench",
+      "aspectRatio": "1280 / 960",
+      "title": "Pendant lights above the kitchen bench",
+      "caption": "East Lindfield • Interior • 3 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-4.webp",
+      "alt": "Bedroom with white shutters",
+      "aspectRatio": "1280 / 960",
+      "title": "Bedroom with white shutters",
+      "caption": "East Lindfield • Interior • 4 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-5.webp",
+      "alt": "Shelves and media unit below a skylight",
+      "aspectRatio": "1280 / 960",
+      "title": "Shelves and media unit below a skylight",
+      "caption": "East Lindfield • Interior • 5 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-6.webp",
+      "alt": "Bedroom beside a curtained window",
+      "aspectRatio": "1280 / 960",
+      "title": "Bedroom beside a curtained window",
+      "caption": "East Lindfield • Interior • 6 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-7.webp",
+      "alt": "Living room and dining table",
+      "aspectRatio": "1280 / 960",
+      "title": "Living room and dining table",
+      "caption": "East Lindfield • Interior • 7 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-8.webp",
+      "alt": "Sitting area and doorway",
+      "aspectRatio": "1280 / 960",
+      "title": "Sitting area and doorway",
+      "caption": "East Lindfield • Interior • 8 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-9.webp",
+      "alt": "Ceiling and cornice detail",
+      "aspectRatio": "1280 / 960",
+      "title": "Ceiling and cornice detail",
+      "caption": "East Lindfield • Interior • 9 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-10.webp",
+      "alt": "Bedroom ceiling and fan",
+      "aspectRatio": "1280 / 960",
+      "title": "Bedroom ceiling and fan",
+      "caption": "East Lindfield • Interior • 10 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-11.webp",
+      "alt": "Skylit living room",
+      "aspectRatio": "1280 / 960",
+      "title": "Skylit living room",
+      "caption": "East Lindfield • Interior • 11 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-12.webp",
+      "alt": "Study with ceiling fan",
+      "aspectRatio": "1280 / 960",
+      "title": "Study with ceiling fan",
+      "caption": "East Lindfield • Interior • 12 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-13.webp",
+      "alt": "Study wall and shelves",
+      "aspectRatio": "1280 / 960",
+      "title": "Study wall and shelves",
+      "caption": "East Lindfield • Interior • 13 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-14.webp",
+      "alt": "Bathroom ceiling and shower",
+      "aspectRatio": "960 / 1280",
+      "title": "Bathroom ceiling and shower",
+      "caption": "East Lindfield • Interior • 14 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-15.webp",
+      "alt": "Bedroom and adjoining room",
+      "aspectRatio": "1280 / 960",
+      "title": "Bedroom and adjoining room",
+      "caption": "East Lindfield • Interior • 15 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-16.webp",
+      "alt": "Sofa and shuttered window",
+      "aspectRatio": "1280 / 960",
+      "title": "Sofa and shuttered window",
+      "caption": "East Lindfield • Interior • 16 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-17.webp",
+      "alt": "Glazed doors and curtains",
+      "aspectRatio": "1280 / 960",
+      "title": "Glazed doors and curtains",
+      "caption": "East Lindfield • Interior • 17 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-18.webp",
+      "alt": "Door beside bookshelves",
+      "aspectRatio": "1280 / 960",
+      "title": "Door beside bookshelves",
+      "caption": "East Lindfield • Interior • 18 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-19.webp",
+      "alt": "Bedroom walls and ceiling",
+      "aspectRatio": "1280 / 960",
+      "title": "Bedroom walls and ceiling",
+      "caption": "East Lindfield • Interior • 19 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-20.webp",
+      "alt": "Built-in bedroom cupboards",
+      "aspectRatio": "1280 / 960",
+      "title": "Built-in bedroom cupboards",
+      "caption": "East Lindfield • Interior • 20 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-21.webp",
+      "alt": "Hallway with timber steps",
+      "aspectRatio": "960 / 1280",
+      "title": "Hallway with timber steps",
+      "caption": "East Lindfield • Interior • 21 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-22.webp",
+      "alt": "Door and hallway trim",
+      "aspectRatio": "960 / 1280",
+      "title": "Door and hallway trim",
+      "caption": "East Lindfield • Interior • 22 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-23.webp",
+      "alt": "Skylight above the shower",
+      "aspectRatio": "1280 / 960",
+      "title": "Skylight above the shower",
+      "caption": "East Lindfield • Interior • 23 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-24.webp",
+      "alt": "Bathroom window and wall",
+      "aspectRatio": "1280 / 960",
+      "title": "Bathroom window and wall",
+      "caption": "East Lindfield • Interior • 24 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-25.webp",
+      "alt": "Small washroom",
+      "aspectRatio": "960 / 1280",
+      "title": "Small washroom",
+      "caption": "East Lindfield • Interior • 25 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-26.webp",
+      "alt": "Bedroom and window trim",
+      "aspectRatio": "1280 / 960",
+      "title": "Bedroom and window trim",
+      "caption": "East Lindfield • Interior • 26 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-27.webp",
+      "alt": "Long hallway and door frame",
+      "aspectRatio": "960 / 1280",
+      "title": "Long hallway and door frame",
+      "caption": "East Lindfield • Interior • 27 of 28"
+    },
+    {
+      "image": "/images/projects/east-lindfield/interior-finish-28.webp",
+      "alt": "Hallway under skylight",
+      "aspectRatio": "960 / 1280",
+      "title": "Hallway under skylight",
+      "caption": "East Lindfield • Interior • 28 of 28"
+    }
+  ]
+},
+{
+  "slug": "east-lindfield-exterior-painting",
+  "title": "East Lindfield Exterior Walls and Gable",
+  "category": "Exterior Painting",
+  "suburb": "East Lindfield, NSW",
+  "summary": "See the brickwork beside the steps and the rear gable before and after painting. The gallery also shows the window surrounds, eaves, downpipes and materials used on site.",
+  "coverImage": "/images/projects/east-lindfield/exterior-finish-14.webp",
+  "coverAlt": "Rear gable and exterior stairs",
+  "projectSlug": "east-lindfield-exterior-painting",
+  "relatedLinks": [
+    {
+      "label": "Painting services in Lindfield",
+      "href": "/painters-lindfield"
+    },
+    {
+      "label": "East Lindfield Interior Repaint",
+      "href": "/projects/east-lindfield-interior-painting"
+    },
+    {
+      "label": "East Lindfield Garage Repaint",
+      "href": "/projects/east-lindfield-garage-painting"
+    }
+  ],
+  "images": [
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-1.webp",
+      "alt": "Finished side stairway and painted brickwork",
+      "aspectRatio": "960 / 1280",
+      "title": "Finished side stairway and painted brickwork",
+      "caption": "East Lindfield • Exterior • 1 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-2.webp",
+      "alt": "Tiled roof and painted gable above the path",
+      "aspectRatio": "1280 / 960",
+      "title": "Tiled roof and painted gable above the path",
+      "caption": "East Lindfield • Exterior • 2 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-3.webp",
+      "alt": "Finished gable and window wall from the garden",
+      "aspectRatio": "1280 / 960",
+      "title": "Finished gable and window wall from the garden",
+      "caption": "East Lindfield • Exterior • 3 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-4.webp",
+      "alt": "Painted walls facing the courtyard",
+      "aspectRatio": "1280 / 960",
+      "title": "Painted walls facing the courtyard",
+      "caption": "East Lindfield • Exterior • 4 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-5.webp",
+      "alt": "Garden view of the finished corner and windows",
+      "aspectRatio": "1280 / 960",
+      "title": "Garden view of the finished corner and windows",
+      "caption": "East Lindfield • Exterior • 5 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-6.webp",
+      "alt": "Painted cladding and trim beside the gate",
+      "aspectRatio": "1280 / 960",
+      "title": "Painted cladding and trim beside the gate",
+      "caption": "East Lindfield • Exterior • 6 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-7.webp",
+      "alt": "Rear elevation with timber steps",
+      "aspectRatio": "1280 / 960",
+      "title": "Rear elevation with timber steps",
+      "caption": "East Lindfield • Exterior • 7 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-8.webp",
+      "alt": "Side wall and window above the path",
+      "aspectRatio": "1280 / 960",
+      "title": "Side wall and window above the path",
+      "caption": "East Lindfield • Exterior • 8 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-9.webp",
+      "alt": "Eaves and downpipe at the covered patio",
+      "aspectRatio": "1280 / 960",
+      "title": "Eaves and downpipe at the covered patio",
+      "caption": "East Lindfield • Exterior • 9 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-10.webp",
+      "alt": "Courtyard view beneath the painted eaves",
+      "aspectRatio": "1280 / 960",
+      "title": "Courtyard view beneath the painted eaves",
+      "caption": "East Lindfield • Exterior • 10 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-11.webp",
+      "alt": "Window trim and adjacent brickwork",
+      "aspectRatio": "1280 / 960",
+      "title": "Window trim and adjacent brickwork",
+      "caption": "East Lindfield • Exterior • 11 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-12.webp",
+      "alt": "Painted soffit above the side passage",
+      "aspectRatio": "960 / 1280",
+      "title": "Painted soffit above the side passage",
+      "caption": "East Lindfield • Exterior • 12 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-13.webp",
+      "alt": "Rear walls viewed from the lawn",
+      "aspectRatio": "1280 / 960",
+      "title": "Rear walls viewed from the lawn",
+      "caption": "East Lindfield • Exterior • 13 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-14.webp",
+      "alt": "Rear gable and exterior stairs",
+      "aspectRatio": "1280 / 960",
+      "title": "Rear gable and exterior stairs",
+      "caption": "East Lindfield • Exterior • 14 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-15.webp",
+      "alt": "Upper balcony and lower terrace",
+      "aspectRatio": "1280 / 960",
+      "title": "Upper balcony and lower terrace",
+      "caption": "East Lindfield • Exterior • 15 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-16.webp",
+      "alt": "Garden entrance and paved approach",
+      "aspectRatio": "1280 / 960",
+      "title": "Garden entrance and paved approach",
+      "caption": "East Lindfield • Exterior • 16 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-17.webp",
+      "alt": "Garden elevation beside the path",
+      "aspectRatio": "1280 / 960",
+      "title": "Garden elevation beside the path",
+      "caption": "East Lindfield • Exterior • 17 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-18.webp",
+      "alt": "Painted planter walls and garden elevation",
+      "aspectRatio": "1280 / 960",
+      "title": "Painted planter walls and garden elevation",
+      "caption": "East Lindfield • Exterior • 18 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-19.webp",
+      "alt": "Brickwork along the upper steps",
+      "aspectRatio": "960 / 1280",
+      "title": "Brickwork along the upper steps",
+      "caption": "East Lindfield • Exterior • 19 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-20.webp",
+      "alt": "Door trim and painted soffit",
+      "aspectRatio": "960 / 1280",
+      "title": "Door trim and painted soffit",
+      "caption": "East Lindfield • Exterior • 20 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-21.webp",
+      "alt": "Covered terrace and glazed doors",
+      "aspectRatio": "1280 / 960",
+      "title": "Covered terrace and glazed doors",
+      "caption": "East Lindfield • Exterior • 21 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-22.webp",
+      "alt": "Garage door and painted gable from the driveway",
+      "aspectRatio": "864 / 864",
+      "title": "Garage door and painted gable from the driveway",
+      "caption": "East Lindfield • Exterior • 22 of 23"
+    },
+    {
+      "image": "/images/projects/east-lindfield/exterior-finish-23.webp",
+      "alt": "Paint containers on a drop sheet",
+      "aspectRatio": "1280 / 960",
+      "title": "Paint containers on a drop sheet",
+      "caption": "Paint containers collected at the end of the job."
+    }
+  ]
+},
+{
+  "slug": "east-lindfield-garage-painting",
+  "title": "East Lindfield Garage Repaint",
+  "category": "Exterior Painting",
+  "suburb": "East Lindfield, NSW",
+  "summary": "The glass block window marks the same wall in both views. We applied Emer-Proof Vapour Control to most of the garage interior and the lower sections of the exterior.",
+  "coverImage": "/images/projects/east-lindfield/garage-finish-1.webp",
+  "coverAlt": "Finished walls and glass block window",
+  "projectSlug": "east-lindfield-garage-painting",
+  "relatedLinks": [
+    {
+      "label": "Painting services in Lindfield",
+      "href": "/painters-lindfield"
+    },
+    {
+      "label": "East Lindfield Interior Repaint",
+      "href": "/projects/east-lindfield-interior-painting"
+    },
+    {
+      "label": "East Lindfield Exterior Walls and Gable",
+      "href": "/projects/east-lindfield-exterior-painting"
+    }
+  ],
+  "images": [
+    {
+      "image": "/images/projects/east-lindfield/garage-finish-1.webp",
+      "alt": "Finished walls and glass block window",
+      "aspectRatio": "1280 / 960",
+      "title": "Finished walls and glass block window",
+      "caption": "East Lindfield • Garage • 1 of 4"
+    },
+    {
+      "image": "/images/projects/east-lindfield/garage-finish-2.webp",
+      "alt": "Finished side wall and storage area",
+      "aspectRatio": "1280 / 960",
+      "title": "Finished side wall and storage area",
+      "caption": "East Lindfield • Garage • 2 of 4"
+    },
+    {
+      "image": "/images/projects/east-lindfield/garage-finish-3.webp",
+      "alt": "Finished garage viewed from the entrance",
+      "aspectRatio": "1280 / 960",
+      "title": "Finished garage viewed from the entrance",
+      "caption": "East Lindfield • Garage • 3 of 4"
+    },
+    {
+      "image": "/images/projects/east-lindfield/garage-finish-4.webp",
+      "alt": "Finished wall beside the garage door",
+      "aspectRatio": "1280 / 960",
+      "title": "Finished wall beside the garage door",
+      "caption": "East Lindfield • Garage • 4 of 4"
+    }
+  ]
+},
 {
   "slug": "cromer-interior-wall-repaint",
   "title": "Cromer Interior Wall Repaint",
@@ -2554,6 +3050,20 @@ export const galleryCollections: GalleryCollection[] = [
   },
   {
     slug: "east-lindfield-exterior-house-repaint",
+    relatedLinks: [
+  {
+    "label": "East Lindfield Interior Repaint",
+    "href": "/projects/east-lindfield-interior-painting"
+  },
+  {
+    "label": "East Lindfield Exterior Walls and Gable",
+    "href": "/projects/east-lindfield-exterior-painting"
+  },
+  {
+    "label": "East Lindfield Garage Repaint",
+    "href": "/projects/east-lindfield-garage-painting"
+  }
+],
     title: "East Lindfield Exterior House Repaint",
     category: "Exterior Painting",
     suburb: "East Lindfield, NSW",

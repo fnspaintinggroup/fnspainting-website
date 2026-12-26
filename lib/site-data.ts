@@ -143,6 +143,18 @@ export const projects = [
 ];
 
 export const reviews = [
+{
+  "name": "Pia R.",
+  "context": "Timber windows · Google review excerpt",
+  "rating": 5,
+  "quote": "Caleb recently painted our old wooden window frames…"
+},
+{
+  "name": "Holly B.",
+  "context": "Exterior painting · Google review excerpt",
+  "rating": 5,
+  "quote": "Fantastic workmanship and quality job recently, painting the exterior of my home."
+},
   {
     name: "Verified Customer",
     rating: 5,
