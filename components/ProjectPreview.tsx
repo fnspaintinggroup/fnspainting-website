@@ -4,6 +4,9 @@ import Link from "next/link";
 import { projects } from "@/lib/projects";
 
 const homepageProjectSlugs = [
+  "east-lindfield-interior-painting",
+  "east-lindfield-exterior-painting",
+  "east-lindfield-garage-painting",
   "chatswood-apartment-interior-repaint",
   "office-room-interior-painting-refresh",
   "mould-damaged-ceiling-restoration-sydney",
@@ -15,8 +18,7 @@ const homepageProjectSlugs = [
 export function ProjectPreview() {
   const previewProjects = homepageProjectSlugs
     .map((slug) => projects.find((project) => project.slug === slug))
-    .filter((project) => project !== undefined)
-    .slice(0, 6);
+    .filter((project) => project !== undefined);
 
   return (
     <div className="grid gap-5 md:grid-cols-3">
